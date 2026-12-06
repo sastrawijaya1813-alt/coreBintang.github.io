@@ -77,42 +77,7 @@ body {
     text-decoration: none;
     color: black;/* === LOGIN PERSIS FOTO v1.1 === */
     font-weight: 700;
-.body-login{
-    background-color: white;
-    display: flex;
-    justify-content: center;
-    padding-top: 20px;
 }
-.login-wrapper{
-    width: 300px;
-    text-align: center;
-}
-.logo-login{
-    display: flex;
-    justify-content: center;
-    background: #f0f0e8;
-    padding: 10px;
-}
-.judul-login{
-    font-weight: bold;
-    margin: 10px 0;
-}
-.kotak-hitam-login{
-    border: 3px solid black;
-    padding: 15px;
-    text-align: left;
-    background: white;
-    min-height: 350px;
-    display: flex;
-    flex-direction: column;
-}
-.kotak-hitam-login label{
-    font-weight: bold;
-    font-size: 16px;
-}
-.kotak-hitam-login input{
-    border: 2px solid black;
-    padding: 5px;
-    margin-bottom: 10px;
-    width: 90%;
-}
+
+.kotak{ border: 3px solid black;width: 130px; display: inline-block;margin: 5px;text-align: center;}
+.kotak img{width: 100%;height: 80px;background: black;display: block;}
