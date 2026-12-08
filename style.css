@@ -81,3 +81,9 @@ body {
 
 .kotak{ border: 3px solid black;width: 130px; display: inline-block;margin: 5px;text-align: center;}
 .kotak img{width: 100%;height: 80px;background: black;display: block;}
+
+.grid5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
